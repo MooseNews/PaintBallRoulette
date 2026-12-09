@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaintShot Roulette</title>
+    <style>
+        #gameContainer {
+            position: relative;
+            width: 800px;
+            height: 400px;
+            margin: 0 auto;
+        }
+        canvas {
+            display: block;
+            background-color: rgb(0, 0, 0);
+        }
+        #startBtn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 150px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body style="background-color: #7B3F00; color: white;" link="beige" vlink="beige" alink="red">
+
+    <center><p>
+        <a href="index.html">Home</a> 
+        <a href="gallery.html">Gallery</a> 
+        <a href="credits.html">Credits</a>
+    </center></p>
+
+    <header>
+        <h1><center>PaintBall Roulette</center></h1>
+    </header>
+
+    <main>
+        <section id="game">
+            <center><h2>Recommended with Sound!</h2></center>
+
+            <div id="gameContainer">
+                <canvas id="gameCanvas" width="800" height="400"></canvas>
+                <img id="startBtn" src="imagefolder/Startbutton.png" alt="Start Game">
+            </div>
+
+            <script src="script.js"></script>
+        </section>
+    </main>
+    //https://samplefocus.com/samples/cartoon-splat-pie-in-face-fx  
+</body>
+</html>
